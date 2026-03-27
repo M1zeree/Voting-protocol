@@ -103,3 +103,12 @@ forge test
 
 - OpenZeppelin Contracts v5
 - Foundry
+
+## address
+0xa326EdE5403daaA6573c197e90b81E61820e1b93 - VegaVotingToken
+
+0xef6df7b43576BE9B82a5e0c92568d88E9ee8ACFE - StakingVV
+
+0xF93CAaF8f4cf4f3a1cD4238E616d50Fe4ec1cfd3 - ResultVotingToken
+
+0x595e14210e34471244830fb528f0Ef60f04f490C - VotingGovernor
